@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.min.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Обрезка фото</title>
+</head>
+<body>
+    <div id="app">
+        <p>Загрузите изображение и обрежьте</p>
+        <div class="buttons-group">
+            <input type="file" id="image-upload" style="display:none;" accept="image/*" />
+            <div class="cropped-container" style="display:none;">
+                <img src="#" alt="" id="image-cropped">
+            </div>
+            <button id="upload-button">Загрузить изображение</button>
+            <button id="crop-button">Обрезать</button>
+            <button id="download-button">Скачать результат</button>
+        </div>
+        <div class="image-wrapper">
+            <img id="displayed-image" src="#" alt="">
+        </div>
+    </div>
+    <script type="module" src="main.ts"></script>
+</body>
+</html>
